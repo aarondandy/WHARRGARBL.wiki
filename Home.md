@@ -8,3 +8,4 @@
 * Some kind of static method wrapper to allow use of var with a lambda (maybe some other trick?)
 * IEnumerable helpers
  * Concat single item (gotta be some other way!)
+ * easily create collections, even when the parameter may be null `CreateList(stuff)` vs `new List<>(stuff ?? Enumerable.Empty<>())`
