@@ -8,10 +8,6 @@
  * a method like SubDir could take an extra parameter, like `bool create`
  * `fileInfos.Select(f => f.FullName)` could be `filePaths.Cast<string>()`
  * In addition to `EnumerateFiles` there could be `EnumerateFileNames`
-* Some kind of IDisposable wrapper for temporarily setting environment variables
- * Or maybe there is something that can be done with a Process?
-* Shorter version of `Environment.GetEnvironmentVariable` would be nice
- * A default parameter would be cool: `GetEnv("VERSION_SUFFIX","-adhoc")` or just `GetEnv("VERSION_SUFFIX")??"-adhoc"`
 * Shorter version of `(T)Enum.Parse(typeof(T), text, true)` also a nullable variant
 * Can `ElementAt` be shortened somehow?
 * Glob searches for path using multiple `**` and `*` and other things like `?`
@@ -33,3 +29,7 @@
 * A simple helper to read things or write things to `*AssemblyInfo.cs`, maybe better in Bau, maybe not...
 * `String.Join(",",stuff)` or `stuff.Join(",")`, probably not worth it
 * String extensions like `.ToDirectoryInfo`
+
+# Done
+* Some kind of IDisposable wrapper for temporarily setting environment variables
+* Shorter version of `Environment.GetEnvironmentVariable` would be nice
